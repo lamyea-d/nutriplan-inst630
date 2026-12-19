@@ -1,0 +1,429 @@
+
+[
+  {
+    "id": 1,
+    "name": "Greek Yogurt Berry Bowl",
+    "emoji": "🫐",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 18,
+    "ironRich": false,
+    "allergens": ["dairy", "nuts"],
+    "ingredients": [
+      "Greek yogurt",
+      "Blueberries",
+      "Strawberries",
+      "Walnuts"
+    ],
+    "steps": [
+      "Spoon yogurt into a bowl.",
+      "Add berries and walnuts."
+    ],
+    "calories": 310
+  },
+  {
+    "id": 2,
+    "name": "Chickpea Quinoa Salad",
+    "emoji": "🥗",
+    "category": "Lunch",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 17,
+    "ironRich": true,
+    "allergens": [],
+    "ingredients": [
+      "Cooked quinoa",
+      "Chickpeas",
+      "Spinach",
+      "Tomatoes",
+      "Lemon"
+    ],
+    "steps": [
+      "Mix cooked quinoa and chickpeas.",
+      "Add chopped vegetables.",
+      "Finish with lemon."
+    ],
+    "calories": 420
+  },
+  {
+    "id": 3,
+    "name": "Grilled Chicken Rice Bowl",
+    "emoji": "🍗",
+    "category": "Dinner",
+    "diet": "omnivore",
+    "craving": "savory",
+    "protein": 36,
+    "ironRich": false,
+    "allergens": [],
+    "ingredients": [
+      "Chicken breast",
+      "Brown rice",
+      "Broccoli",
+      "Olive oil"
+    ],
+    "steps": [
+      "Cook rice.",
+      "Grill chicken until safely cooked.",
+      "Steam broccoli and assemble."
+    ],
+    "calories": 510
+  },
+  {
+    "id": 4,
+    "name": "Spinach Lentil Soup",
+    "emoji": "🍲",
+    "category": "Lunch",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 19,
+    "ironRich": true,
+    "allergens": [],
+    "ingredients": [
+      "Lentils",
+      "Spinach",
+      "Carrots",
+      "Vegetable broth"
+    ],
+    "steps": [
+      "Simmer lentils and carrots in broth until tender.",
+      "Stir in spinach before serving."
+    ],
+    "calories": 330
+  },
+  {
+    "id": 5,
+    "name": "Banana Oat Pancakes",
+    "emoji": "🥞",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 12,
+    "ironRich": false,
+    "allergens": ["dairy", "eggs"],
+    "ingredients": [
+      "Oats",
+      "Banana",
+      "Milk",
+      "Egg"
+    ],
+    "steps": [
+      "Blend ingredients into batter.",
+      "Cook small pancakes until fully set."
+    ],
+    "calories": 360
+  },
+  {
+    "id": 6,
+    "name": "Salmon Veggie Plate",
+    "emoji": "🐟",
+    "category": "Dinner",
+    "diet": "omnivore",
+    "craving": "savory",
+    "protein": 34,
+    "ironRich": false,
+    "allergens": ["fish"],
+    "ingredients": [
+      "Salmon",
+      "Sweet potato",
+      "Green beans",
+      "Olive oil"
+    ],
+    "steps": [
+      "Roast sweet potato.",
+      "Cook salmon to a safe temperature.",
+      "Steam beans and serve."
+    ],
+    "calories": 540
+  },
+  {
+    "id": 7,
+    "name": "Black Bean Tacos",
+    "emoji": "🌮",
+    "category": "Dinner",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 16,
+    "ironRich": true,
+    "allergens": [],
+    "ingredients": [
+      "Black beans",
+      "Corn tortillas",
+      "Avocado",
+      "Salsa",
+      "Lettuce"
+    ],
+    "steps": [
+      "Warm beans and tortillas.",
+      "Fill with beans, avocado, salsa and lettuce."
+    ],
+    "calories": 440
+  },
+  {
+    "id": 8,
+    "name": "Berry Chia Pudding",
+    "emoji": "🍓",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 9,
+    "ironRich": false,
+    "allergens": [],
+    "ingredients": [
+      "Chia seeds",
+      "Oat milk",
+      "Mixed berries",
+      "Cinnamon"
+    ],
+    "steps": [
+      "Stir chia seeds into oat milk.",
+      "Refrigerate until thick.",
+      "Top with berries."
+    ],
+    "calories": 280
+  },
+  {
+    "id": 9,
+    "name": "Tofu Veggie Stir-Fry",
+    "emoji": "🥦",
+    "category": "Dinner",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 24,
+    "ironRich": true,
+    "allergens": ["soy"],
+    "ingredients": [
+      "Firm tofu",
+      "Bell peppers",
+      "Broccoli",
+      "Rice",
+      "Ginger"
+    ],
+    "steps": [
+      "Cook rice.",
+      "Sauté tofu and vegetables until cooked.",
+      "Season with ginger and serve."
+    ],
+    "calories": 460
+  },
+  {
+    "id": 10,
+    "name": "Apple Cinnamon Oatmeal",
+    "emoji": "🍎",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 10,
+    "ironRich": false,
+    "allergens": [],
+    "ingredients": [
+      "Rolled oats",
+      "Apple",
+      "Cinnamon",
+      "Oat milk"
+    ],
+    "steps": [
+      "Cook oats in oat milk.",
+      "Add diced apple and cinnamon."
+    ],
+    "calories": 320
+  },
+  {
+    "id": 11,
+    "name": "Chicken Shawarma Bowl",
+    "emoji": "🥙",
+    "category": "Lunch",
+    "diet": "omnivore",
+    "craving": "savory",
+    "protein": 38,
+    "ironRich": false,
+    "allergens": ["dairy"],
+    "ingredients": [
+      "Chicken breast",
+      "Brown rice",
+      "Cucumber",
+      "Tomatoes",
+      "Greek yogurt",
+      "Shawarma spices"
+    ],
+    "steps": [
+      "Season chicken with shawarma spices.",
+      "Cook chicken until fully cooked.",
+      "Serve over rice with vegetables and yogurt sauce."
+    ],
+    "calories": 520
+  },
+  {
+    "id": 12,
+    "name": "Strawberry Banana Smoothie",
+    "emoji": "🍓",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 15,
+    "ironRich": false,
+    "allergens": ["dairy"],
+    "ingredients": [
+      "Strawberries",
+      "Banana",
+      "Greek yogurt",
+      "Milk",
+      "Honey"
+    ],
+    "steps": [
+      "Add all ingredients to a blender.",
+      "Blend until smooth.",
+      "Pour into a glass and serve."
+    ],
+    "calories": 290
+  },
+  {
+    "id": 13,
+    "name": "Beef and Vegetable Rice Bowl",
+    "emoji": "🍚",
+    "category": "Dinner",
+    "diet": "omnivore",
+    "craving": "savory",
+    "protein": 35,
+    "ironRich": true,
+    "allergens": [],
+    "ingredients": [
+      "Lean beef",
+      "Brown rice",
+      "Bell peppers",
+      "Carrots",
+      "Olive oil"
+    ],
+    "steps": [
+      "Cook brown rice.",
+      "Cook beef thoroughly in a pan.",
+      "Add vegetables and cook until tender.",
+      "Serve beef and vegetables over rice."
+    ],
+    "calories": 550
+  },
+  {
+    "id": 14,
+    "name": "Avocado Egg Toast",
+    "emoji": "🥑",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 16,
+    "ironRich": false,
+    "allergens": ["eggs", "wheat"],
+    "ingredients": [
+      "Whole wheat bread",
+      "Avocado",
+      "Eggs",
+      "Black pepper",
+      "Lemon juice"
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Mash avocado with lemon juice.",
+      "Cook eggs to your preference.",
+      "Spread avocado on toast and add eggs."
+    ],
+    "calories": 350
+  },
+  {
+    "id": 15,
+    "name": "Mediterranean Chickpea Wrap",
+    "emoji": "🌯",
+    "category": "Lunch",
+    "diet": "vegetarian",
+    "craving": "savory",
+    "protein": 18,
+    "ironRich": true,
+    "allergens": ["wheat", "dairy"],
+    "ingredients": [
+      "Whole wheat tortilla",
+      "Chickpeas",
+      "Feta cheese",
+      "Cucumber",
+      "Tomatoes",
+      "Lettuce"
+    ],
+    "steps": [
+      "Mash chickpeas lightly.",
+      "Add chickpeas and vegetables to the tortilla.",
+      "Sprinkle feta cheese on top.",
+      "Wrap and serve."
+    ],
+    "calories": 430
+  },
+  {
+    "id": 16,
+    "name": "Peanut Butter Banana Oatmeal",
+    "emoji": "🥜",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 14,
+    "ironRich": false,
+    "allergens": ["peanuts"],
+    "ingredients": [
+      "Rolled oats",
+      "Banana",
+      "Peanut butter",
+      "Oat milk",
+      "Cinnamon"
+    ],
+    "steps": [
+      "Cook oats in oat milk.",
+      "Slice banana and add to oatmeal.",
+      "Top with peanut butter and cinnamon."
+    ],
+    "calories": 410
+  },
+  {
+    "id": 17,
+    "name": "Turkey and Sweet Potato Bowl",
+    "emoji": "🍠",
+    "category": "Dinner",
+    "diet": "omnivore",
+    "craving": "savory",
+    "protein": 32,
+    "ironRich": true,
+    "allergens": [],
+    "ingredients": [
+      "Ground turkey",
+      "Sweet potato",
+      "Spinach",
+      "Olive oil",
+      "Garlic"
+    ],
+    "steps": [
+      "Roast diced sweet potatoes until tender.",
+      "Cook ground turkey thoroughly with garlic.",
+      "Sauté spinach.",
+      "Combine everything in a bowl."
+    ],
+    "calories": 490
+  },
+  {
+    "id": 18,
+    "name": "Mango Chia Yogurt Bowl",
+    "emoji": "🥭",
+    "category": "Breakfast",
+    "diet": "vegetarian",
+    "craving": "sweet",
+    "protein": 17,
+    "ironRich": false,
+    "allergens": ["dairy"],
+    "ingredients": [
+      "Greek yogurt",
+      "Mango",
+      "Chia seeds",
+      "Honey",
+      "Coconut flakes"
+    ],
+    "steps": [
+      "Add Greek yogurt to a bowl.",
+      "Top with diced mango and chia seeds.",
+      "Drizzle with honey and sprinkle coconut flakes."
+    ],
+    "calories": 340
+  }
+]

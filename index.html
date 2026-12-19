@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NutriPlan helps you explore meals that match your preferences." />
+
+  <title>NutriPlan | Personalized Meal Ideas</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header and navigation -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#home">🌿 NutriPlan</a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#profile">Profile</a>
+      <a href="#bloodwork">Bloodwork</a>
+      <a href="#meals">Meals</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Home section -->
+    <section id="home" class="hero">
+      <div>
+        <span class="eyebrow">A simpler way to eat well</span>
+        <h1>Healthy meals that fit your life.</h1>
+
+        <p>
+          Explore balanced meal ideas based on your preferences,
+          allergies, and cravings.
+        </p>
+
+        <a class="button" href="#profile">Get started</a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        🥑<span>🥗</span>
+      </div>
+    </section>
+
+    <!-- Food preferences form -->
+    <section id="profile" class="panel">
+      <div class="section-heading">
+        <span class="eyebrow">Step 1</span>
+        <h2>Your food profile</h2>
+        <p>Tell us what you enjoy and what you need to avoid.</p>
+      </div>
+
+      <form id="profile-form">
+        <div class="form-grid">
+
+          <div>
+            <label for="goal">Nutrition goal</label>
+            <select id="goal">
+              <option value="balanced">Eat balanced meals</option>
+              <option value="protein">Get more protein</option>
+              <option value="iron">Explore iron-rich foods</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="craving">What are you craving?</label>
+            <select id="craving">
+              <option value="any">Anything</option>
+              <option value="savory">Savory</option>
+              <option value="sweet">Sweet</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="diet">Food preference</label>
+            <select id="diet">
+              <option value="any">No preference</option>
+              <option value="vegetarian">Vegetarian</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Allergies (select all that apply)</legend>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="nuts" />
+              Nuts
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="peanuts" />
+              Peanuts
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="dairy" />
+              Dairy
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="eggs" />
+              Eggs
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="wheat" />
+              Wheat
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="soy" />
+              Soy
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="fish" />
+              Fish
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="allergy" value="shellfish" />
+              Shellfish
+            </label>
+          </fieldset>
+
+        </div>
+
+        <button type="submit">Save preferences</button>
+
+        <p
+          id="profile-status"
+          class="status"
+          role="status"
+          aria-live="polite">
+        </p>
+      </form>
+    </section>
+
+    <!-- Optional bloodwork notes -->
+    <section id="bloodwork" class="panel pale">
+      <div class="section-heading">
+        <span class="eyebrow">Step 2 · Optional</span>
+        <h2>Bloodwork notes</h2>
+
+        <p>
+          Enter sample values to keep a personal note.
+          NutriPlan does not diagnose conditions or interpret
+          whether results are normal.
+        </p>
+      </div>
+
+      <form id="blood-form">
+        <div class="form-grid">
+
+          <div>
+            <label for="vitamin-d">Vitamin D (ng/mL)</label>
+            <input
+              id="vitamin-d"
+              type="number"
+              min="0"
+              max="300"
+              step="0.1"
+              placeholder="Optional"
+            />
+          </div>
+
+          <div>
+            <label for="hemoglobin">Hemoglobin (g/dL)</label>
+            <input
+              id="hemoglobin"
+              type="number"
+              min="0"
+              max="30"
+              step="0.1"
+              placeholder="Optional"
+            />
+          </div>
+
+        </div>
+
+        <button type="submit">Save notes</button>
+
+        <p
+          id="blood-status"
+          class="status"
+          role="status"
+          aria-live="polite">
+        </p>
+
+        <p class="small">
+          Your entries are stored only in this browser.
+          Use fictional values for this class demonstration.
+          Talk to a healthcare professional about actual lab results.
+        </p>
+      </form>
+    </section>
+
+    <!-- Meal suggestions -->
+    <section id="meals" class="panel">
+      <div class="section-heading">
+        <span class="eyebrow">Step 3</span>
+        <h2>Your meal suggestions</h2>
+        <p>Find recipe ideas that match your food profile.</p>
+      </div>
+
+      <div class="actions">
+        <button id="find-meals" type="button">
+          Find matching meals
+        </button>
+
+        <button id="reset" class="secondary" type="button">
+          Reset filters
+        </button>
+      </div>
+
+      <p id="meal-status" role="status" aria-live="polite"></p>
+
+      <div id="meal-grid" class="meal-grid"></div>
+
+      <div
+        id="recipe-detail"
+        class="recipe-detail"
+        tabindex="-1"
+        hidden>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="about">
+      <h2>About NutriPlan</h2>
+
+      <p>
+        NutriPlan is a student-built nutrition planning demo.
+        It suggests recipes based on food preferences, not medical treatment.
+        Nutrient information is illustrative, and users should always
+        check ingredients for allergens.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 NutriPlan · Student project ·
+    <a href="#about">About & limitations</a>
+  </footer>
+
+</body>
+</html>
