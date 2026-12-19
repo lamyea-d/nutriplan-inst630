@@ -160,7 +160,7 @@ async function loadRecipes() {
   document.querySelector('#meal-status').textContent = 'Loading recipes…';
 
   try {
-    const response = await fetch('data/recipes.json');
+    const response = await fetch("recipes.json");
 
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
